@@ -18,7 +18,7 @@ This way no keys has to be shipped with the .msi and the only customization need
 - Agent / Server: NETCOREAPP2.1 / NET471 (WIN / MONO 5.12+)
 - Libraries: NETSTANDARD2
 #### Progress:
- - [ ] Convert projects to new SDK csproj format
+ - [x] Convert projects to new SDK csproj format
  - [ ] Move to dual framework targeting
  - [ ] Fix module runtime on .NET Core
  - [ ] Fix OS-related issues
