@@ -19,6 +19,8 @@ This way no keys has to be shipped with the .msi and the only customization need
 - Libraries: NETSTANDARD2
 #### Progress:
  - [x] Convert projects to new SDK csproj format
- - [ ] Move to dual framework targeting
+ - [x] Move to dual framework targeting
+ - [x] Migrate to Entity Framework Core
+ - [x] Migrate to Asp.NET Core
  - [ ] Fix module runtime on .NET Core
  - [ ] Fix OS-related issues
